@@ -2,6 +2,8 @@
 
 Analyze your profile.json and discover what to do today.
 
+<img width="1595" height="720" alt="image" src="https://github.com/user-attachments/assets/f6f788c5-3580-4529-add6-c2d81de95b50" />
+
 ## Quick Start (File Upload - Recommended)
 
 1. Double-click `index.html` or open in browser
